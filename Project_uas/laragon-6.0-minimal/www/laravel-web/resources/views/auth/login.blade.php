@@ -177,6 +177,13 @@
             transform: scale(0.98);
         }
 
+        .error-message {
+            color: red;
+            font-size: 11px;
+            text-align: left;
+            margin-bottom: 12px;
+        }
+
         .footer {
             margin-top: 65px;
             font-size: 9px;
@@ -220,31 +227,41 @@
                 Silakan masuk untuk melanjutkan ke sistem
             </div>
 
-            <form id="loginForm">
+            <form method="POST" action="{{ route('login.process') }}">
 
+                @csrf
+
+                <!-- EMAIL -->
                 <div class="input-group">
                     <span class="input-icon">♙</span>
 
-                    <input type="text"
-                           name="username"
-                           id="username"
-                           placeholder="Email atau Username"
-                           required>
+                    <input
+                        type="email"
+                        name="email"
+                        id="email"
+                        value="{{ old('email') }}"
+                        placeholder="Email"
+                        required
+                    >
                 </div>
 
+                <!-- PASSWORD -->
                 <div class="input-group">
                     <span class="input-icon">♙</span>
 
-                    <input type="password"
-                           name="password"
-                           id="password"
-                           placeholder="Password"
-                           required>
+                    <input
+                        type="password"
+                        name="password"
+                        id="password"
+                        placeholder="Password"
+                        required
+                    >
 
                     <span class="eye"
                           onclick="togglePassword()">◉</span>
                 </div>
 
+                <!-- JENIS PENGGUNA -->
                 <div class="role-title">
                     Pilih Jenis Pengguna
                 </div>
@@ -252,29 +269,45 @@
                 <div class="role-group">
 
                     <label>
-                        <input type="radio"
-                               name="role"
-                               value="mahasiswa"
-                               checked>
+                        <input
+                            type="radio"
+                            name="role"
+                            value="mahasiswa"
+                            {{ old('role', 'mahasiswa') == 'mahasiswa' ? 'checked' : '' }}
+                        >
                         Mahasiswa
                     </label>
 
                     <label>
-                        <input type="radio"
-                               name="role"
-                               value="dosen">
+                        <input
+                            type="radio"
+                            name="role"
+                            value="dosen"
+                            {{ old('role') == 'dosen' ? 'checked' : '' }}
+                        >
                         Dosen
                     </label>
 
                     <label>
-                        <input type="radio"
-                               name="role"
-                               value="admin">
+                        <input
+                            type="radio"
+                            name="role"
+                            value="admin"
+                            {{ old('role') == 'admin' ? 'checked' : '' }}
+                        >
                         Admin
                     </label>
 
                 </div>
 
+                <!-- PESAN ERROR -->
+                @if ($errors->any())
+                    <div class="error-message">
+                        {{ $errors->first() }}
+                    </div>
+                @endif
+
+                <!-- TOMBOL LOGIN -->
                 <button type="submit" class="btn-login">
                     Masuk
                 </button>
@@ -298,26 +331,6 @@
         password.type =
             password.type === "password" ? "text" : "password";
     }
-
-    document.getElementById("loginForm").addEventListener("submit", function(event) {
-        event.preventDefault();
-
-        const username = document.getElementById("username").value;
-        const password = document.getElementById("password").value;
-        const role = document.querySelector('input[name="role"]:checked').value;
-
-        if (username === "" || password === "") {
-            alert("Email/Username dan Password harus diisi!");
-            return;
-        }
-
-        alert(
-            "Tombol Masuk berhasil diklik!\n" +
-            "Username: " + username + "\n" +
-            "Jenis pengguna: " + role + "\n\n" +
-            "Form sudah berfungsi, tetapi proses autentikasi Laravel belum dihubungkan."
-        );
-    });
 </script>
 
 </body>
