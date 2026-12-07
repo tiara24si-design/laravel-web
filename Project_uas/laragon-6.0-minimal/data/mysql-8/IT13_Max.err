@@ -1,0 +1,6 @@
+2026-11-16T00:56:10.134193Z 0 [Warning] [MY-010918] [Server] 'default_authentication_plugin' is deprecated and will be removed in a future release. Please use authentication_policy instead.
+2026-11-16T00:56:10.134213Z 0 [System] [MY-013169] [Server] C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\bin\mysql\mysql-8.0.30-winx64\bin\mysqld.exe (mysqld 8.0.30) initializing of server in progress as process 13344
+2026-11-16T00:56:10.169228Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-11-16T00:56:10.496621Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-11-16T00:56:10.936663Z 0 [Warning] [MY-013829] [Server] Missing data directory for ICU regular expressions: C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\bin\mysql\mysql-8.0.30-winx64\lib\private\.
+2026-11-16T00:56:11.129204Z 6 [Warning] [MY-010453] [Server] root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option.

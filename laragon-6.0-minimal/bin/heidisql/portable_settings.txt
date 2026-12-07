@@ -31,7 +31,7 @@ ColPositions_MainForm.ListTables<|||>1<|||>0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
 ColSort_MainForm.ListTables<|||>1<|||>0,0
 MainWinWidth<|||>3<|||>993
 MainWinHeight<|||>3<|||>525
-MainWinMaximized<|||>3<|||>1
+MainWinMaximized<|||>3<|||>0
 DataFontSize<|||>3<|||>11
 FontSize<|||>3<|||>16
 ColWidths_frmTableEditor.listColumns<|||>1<|||>42,100,154,90,60,65,50,117,130,140,100,100
@@ -64,7 +64,7 @@ Servers\Laragon.MySQL\CleartextPluginEnabled<|||>3<|||>0
 Servers\Laragon.MySQL\User<|||>1<|||>root
 Servers\Laragon.MySQL\Password<|||>1<|||>9
 Servers\Laragon.MySQL\LoginPrompt<|||>3<|||>0
-Servers\Laragon.MySQL\Port<|||>1<|||>3309
+Servers\Laragon.MySQL\Port<|||>1<|||>3306
 Servers\Laragon.MySQL\NetType<|||>3<|||>0
 Servers\Laragon.MySQL\Compressed<|||>3<|||>0
 Servers\Laragon.MySQL\LocalTimeZone<|||>3<|||>0
@@ -80,7 +80,7 @@ Servers\Laragon.MySQL\SshExecutable<|||>1<|||>plink.exe
 Servers\Laragon.MySQL\SSHtunnelHost<|||>1<|||>
 Servers\Laragon.MySQL\SSHtunnelHostPort<|||>3<|||>22
 Servers\Laragon.MySQL\SSHtunnelUser<|||>1<|||>
-Servers\Laragon.MySQL\SSHtunnelPassword<|||>1<|||>8
+Servers\Laragon.MySQL\SSHtunnelPassword<|||>1<|||>6
 Servers\Laragon.MySQL\SSHtunnelTimeout<|||>3<|||>4
 Servers\Laragon.MySQL\SSHtunnelPrivateKey<|||>1<|||>
 Servers\Laragon.MySQL\SSHtunnelPort<|||>3<|||>3307
@@ -93,10 +93,10 @@ Servers\Laragon.MySQL\IgnoreDatabasePattern<|||>1<|||>
 Servers\Laragon.MySQL\LogFileDdl<|||>3<|||>0
 Servers\Laragon.MySQL\LogFileDml<|||>3<|||>0
 Servers\Laragon.MySQL\LogFilePath<|||>1<|||>C:\Users\Administrator\AppData\Roaming\HeidiSQL\Logs\%session\%db\%y%m%d.sql
-Servers\Laragon.MySQL\RefusedCount<|||>3<|||>10
+Servers\Laragon.MySQL\RefusedCount<|||>3<|||>11
 Servers\Laragon.MySQL\ServerVersionFull<|||>1<|||>8.0.30 - MySQL Community Server - GPL
-Servers\Laragon.MySQL\ConnectCount<|||>3<|||>13
+Servers\Laragon.MySQL\ConnectCount<|||>3<|||>14
 Servers\Laragon.MySQL\ServerVersion<|||>3<|||>80030
-Servers\Laragon.MySQL\LastConnect<|||>1<|||>2025-08-31 23:45:59
-Servers\Laragon.MySQL\lastUsedDB<|||>1<|||>sys
+Servers\Laragon.MySQL\LastConnect<|||>1<|||>2026-11-09 08:15:27
+Servers\Laragon.MySQL\lastUsedDB<|||>1<|||>laravel
 Servers\Laragon.MySQL\QueryHistory\2<|||>1<|||>2024-10-20 14:33:37|myapps|0|SELECT * FROM pelanggan

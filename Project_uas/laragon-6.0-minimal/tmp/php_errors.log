@@ -1,0 +1,159 @@
+[16-Nov-2026 01:14:00 UTC] PHP Fatal error:  Cannot use Illuminate\Support\Facades\Route as Route because the name is already in use in C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\routes\web.php on line 6
+[16-Nov-2026 01:14:00 UTC] PHP Fatal error:  Cannot use Illuminate\Support\Facades\Route as Route because the name is already in use in C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\routes\web.php on line 6
+[16-Nov-2026 02:29:49 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php:393) in C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php:328
+Stack trace:
+#0 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(267): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', 'C:\\Tiara_2SIC\\P...', 328)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():266}(2, 'Cannot modify h...', 'C:\\Tiara_2SIC\\P...', 328)
+#2 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php(328): header('HTTP/1.1 500 In...', true, 500)
+#3 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php(407): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(230): Symfony\Component\HttpFoundation\Response->send()
+#5 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(207): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(Error))
+#6 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(267): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(Error))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():266}(Object(Error))
+#8 {main}
+  thrown in C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php on line 328
+[16-Nov-2026 02:29:49 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php:393) in C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php:328
+Stack trace:
+#0 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(267): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', 'C:\\Tiara_2SIC\\P...', 328)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():266}(2, 'Cannot modify h...', 'C:\\Tiara_2SIC\\P...', 328)
+#2 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php(328): header('HTTP/1.1 500 In...', true, 500)
+#3 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php(407): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(230): Symfony\Component\HttpFoundation\Response->send()
+#5 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(207): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(Symfony\Component\ErrorHandler\Error\FatalError))
+#6 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(243): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(Symfony\Component\ErrorHandler\Error\FatalError))
+#7 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(267): Illuminate\Foundation\Bootstrap\HandleExceptions->handleShutdown()
+#8 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():266}()
+#9 {main}
+  thrown in C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php on line 328
+[17-Nov-2026 01:04:00 UTC] PHP Fatal error:  Cannot use App\Http\Controllers\AuthController as AuthController because the name is already in use in D:\Kurnia-2SIB\laragon-6.0-minimal\www\prak-kurnia\routes\web.php on line 69
+[23-Nov-2026 01:11:24 UTC] PHP Fatal error:  Cannot use App\Http\Controllers\ReservasiController as ReservasiController because the name is already in use in C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\routes\web.php on line 14
+[23-Nov-2026 01:32:54 UTC] PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\app\Http\Controllers\ReservasiController.php on line 4
+[23-Nov-2026 01:33:13 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\app\Http\Controllers\ReservasiController.php:1) in C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php:328
+Stack trace:
+#0 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(267): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', 'C:\\Tiara_2SIC\\P...', 328)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():266}(2, 'Cannot modify h...', 'C:\\Tiara_2SIC\\P...', 328)
+#2 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php(328): header('HTTP/1.1 500 In...', true, 500)
+#3 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php(407): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(230): Symfony\Component\HttpFoundation\Response->send()
+#5 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(207): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(ErrorException))
+#6 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(267): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(ErrorException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():266}(Object(ErrorException))
+#8 {main}
+  thrown in C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php on line 328
+[23-Nov-2026 01:33:13 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\app\Http\Controllers\ReservasiController.php:1) in C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php:328
+Stack trace:
+#0 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(267): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', 'C:\\Tiara_2SIC\\P...', 328)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():266}(2, 'Cannot modify h...', 'C:\\Tiara_2SIC\\P...', 328)
+#2 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php(328): header('HTTP/1.1 500 In...', true, 500)
+#3 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php(407): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(230): Symfony\Component\HttpFoundation\Response->send()
+#5 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(207): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(Symfony\Component\ErrorHandler\Error\FatalError))
+#6 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(243): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(Symfony\Component\ErrorHandler\Error\FatalError))
+#7 C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(267): Illuminate\Foundation\Bootstrap\HandleExceptions->handleShutdown()
+#8 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():266}()
+#9 {main}
+  thrown in C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\vendor\symfony\http-foundation\Response.php on line 328
+[23-Nov-2026 01:33:31 UTC] PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\app\Http\Controllers\ReservasiController.php on line 4
+[23-Nov-2026 01:34:11 UTC] PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\app\Http\Controllers\ReservasiController.php on line 4
+[23-Nov-2026 01:34:28 UTC] PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\app\Http\Controllers\ReservasiController.php on line 4
+[23-Nov-2026 01:35:22 UTC] PHP Fatal error:  Namespace declaration statement has to be the very first statement or after any declare call in the script in C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\www\laravel-web\app\Http\Controllers\ReservasiController.php on line 4
+[23-Nov-2026 10:00:52 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php:393) in D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php:328
+Stack trace:
+#0 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', 'D:\\NurAuliaMarw...', 328)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', 'D:\\NurAuliaMarw...', 328)
+#2 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php(328): header('HTTP/1.1 500 In...', true, 500)
+#3 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php(407): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#6 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#8 {main}
+  thrown in D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php on line 328
+[23-Nov-2026 10:00:52 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php:393) in D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php:328
+Stack trace:
+#0 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', 'D:\\NurAuliaMarw...', 328)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', 'D:\\NurAuliaMarw...', 328)
+#2 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php(328): header('HTTP/1.1 500 In...', true, 500)
+#3 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php(407): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(Symfony\Component\ErrorHandler\Error\FatalError))
+#6 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(241): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(Symfony\Component\ErrorHandler\Error\FatalError))
+#7 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleShutdown()
+#8 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}()
+#9 {main}
+  thrown in D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php on line 328
+[23-Nov-2026 10:05:18 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php:393) in D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php:328
+Stack trace:
+#0 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', 'D:\\NurAuliaMarw...', 328)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', 'D:\\NurAuliaMarw...', 328)
+#2 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php(328): header('HTTP/1.1 500 In...', true, 500)
+#3 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php(407): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#6 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#8 {main}
+  thrown in D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php on line 328
+[23-Nov-2026 10:05:18 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php:393) in D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php:328
+Stack trace:
+#0 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', 'D:\\NurAuliaMarw...', 328)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', 'D:\\NurAuliaMarw...', 328)
+#2 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php(328): header('HTTP/1.1 500 In...', true, 500)
+#3 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php(407): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(Symfony\Component\ErrorHandler\Error\FatalError))
+#6 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(241): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(Symfony\Component\ErrorHandler\Error\FatalError))
+#7 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleShutdown()
+#8 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}()
+#9 {main}
+  thrown in D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php on line 328
+[23-Nov-2026 10:08:38 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php:393) in D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php:328
+Stack trace:
+#0 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', 'D:\\NurAuliaMarw...', 328)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', 'D:\\NurAuliaMarw...', 328)
+#2 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php(328): header('HTTP/1.1 500 In...', true, 500)
+#3 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php(407): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#6 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#8 {main}
+  thrown in D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php on line 328
+[23-Nov-2026 10:08:38 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php:393) in D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php:328
+Stack trace:
+#0 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', 'D:\\NurAuliaMarw...', 328)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', 'D:\\NurAuliaMarw...', 328)
+#2 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php(328): header('HTTP/1.1 500 In...', true, 500)
+#3 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php(407): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(Symfony\Component\ErrorHandler\Error\FatalError))
+#6 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(241): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(Symfony\Component\ErrorHandler\Error\FatalError))
+#7 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleShutdown()
+#8 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}()
+#9 {main}
+  thrown in D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php on line 328
+[23-Nov-2026 10:08:41 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php:393) in D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php:328
+Stack trace:
+#0 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', 'D:\\NurAuliaMarw...', 328)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', 'D:\\NurAuliaMarw...', 328)
+#2 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php(328): header('HTTP/1.1 500 In...', true, 500)
+#3 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php(407): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#6 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#7 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(Object(Illuminate\Contracts\Container\BindingResolutionException))
+#8 {main}
+  thrown in D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php on line 328
+[23-Nov-2026 10:08:41 UTC] PHP Fatal error:  Uncaught ErrorException: Cannot modify header information - headers already sent by (output started at D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php:393) in D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php:328
+Stack trace:
+#0 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleError(2, 'Cannot modify h...', 'D:\\NurAuliaMarw...', 328)
+#1 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}(2, 'Cannot modify h...', 'D:\\NurAuliaMarw...', 328)
+#2 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php(328): header('HTTP/1.1 500 In...', true, 500)
+#3 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php(407): Symfony\Component\HttpFoundation\Response->sendHeaders()
+#4 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(228): Symfony\Component\HttpFoundation\Response->send()
+#5 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(205): Illuminate\Foundation\Bootstrap\HandleExceptions->renderHttpResponse(Object(Symfony\Component\ErrorHandler\Error\FatalError))
+#6 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(241): Illuminate\Foundation\Bootstrap\HandleExceptions->handleException(Object(Symfony\Component\ErrorHandler\Error\FatalError))
+#7 D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\laravel\framework\src\Illuminate\Foundation\Bootstrap\HandleExceptions.php(265): Illuminate\Foundation\Bootstrap\HandleExceptions->handleShutdown()
+#8 [internal function]: Illuminate\Foundation\Bootstrap\HandleExceptions->{closure:Illuminate\Foundation\Bootstrap\HandleExceptions::forwardsTo():264}()
+#9 {main}
+  thrown in D:\NurAuliaMarwa-2SIA\laragon-6.0-minimal2\laragon-6.0-minimal\www\aul-prak\vendor\symfony\http-foundation\Response.php on line 328

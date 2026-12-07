@@ -1,0 +1,37 @@
+4e34 start_logger              154 ---- 2026/11/16 09:51:45.086 -------------------------------------------------
+4e34 start_logger              160 Host process is 'cmd.exe' (pid 20020)
+4e34 start_logger              164 DLL path is 'C:\Tiara_2SIC\Project_uas\laragon-6.0-minimal\bin\cmder\vendor\clink'
+4e34 start_logger              178 Windows version 10.0.26200 (x64)
+4e34 start_logger              181 Clink version 1.2.46.69fc92 (x64)
+4e34 hook_setter::hook_setter  156 >>> Started hook transaction.
+4e34 hook_setter::attach_iat   313 Attempting to hook SetEnvironmentVariableW in IAT for module 00007FF745260000.
+4e34 pe_info::iterate_imports  160 Found import in 'api-ms-win-core-processenvironment-l1-1-0.dll'
+4e34 find_iat                  121 Found import at 00007FF74529AE70 (value is 00007FFD107EDC10).
+4e34 hook_setter::attach_iat   313 Attempting to hook WriteConsoleW in IAT for module 00007FF745260000.
+4e34 pe_info::iterate_imports  160 Found import in 'api-ms-win-core-console-l1-1-0.dll'
+4e34 find_iat                  121 Found import at 00007FF74529AAB8 (value is 00007FFD107E8150).
+4e34 hook_setter::attach_iat   313 Attempting to hook GetEnvironmentVariableW in IAT for module 00007FF745260000.
+4e34 pe_info::iterate_imports  160 Found import in 'api-ms-win-core-processenvironment-l1-1-0.dll'
+4e34 find_iat                  121 Found import at 00007FF74529AE50 (value is 00007FFD107CDC00).
+4e34 hook_setter::commit       204 <<< Hook transaction committed.
+4e34 hook_setter::hook_setter  156 >>> Started hook transaction.
+4e34 hook_setter::detach_iat   356 Attempting to unhook 00007FFCD78DADF0 from GetEnvironmentVariableW in IAT for module 00007FF745260000.
+4e34 pe_info::iterate_imports  160 Found import in 'api-ms-win-core-processenvironment-l1-1-0.dll'
+4e34 find_iat                  121 Found import at 00007FF74529AE50 (value is 00007FFCD78DADF0).
+4e34 hook_setter::commit       204 <<< Hook transaction committed.
+4e34 hook_setter::hook_setter  156 >>> Started hook transaction.
+4e34 hook_setter::attach_iat   313 Attempting to hook ReadConsoleW in IAT for module 00007FF745260000.
+4e34 pe_info::iterate_imports  160 Found import in 'api-ms-win-core-console-l1-1-0.dll'
+4e34 find_iat                  121 Found import at 00007FF74529AAC8 (value is 00007FFD107CE950).
+4e34 hook_setter::commit       204 <<< Hook transaction committed.
+4e34 reset_handle              145 resetting mismatched stdin handle
+4e34 reset_handle              145 resetting mismatched stdout handle
+4e34 reset_handle              145 resetting mismatched stderr handle
+4e34 win_screen_buffer::begin  227 Using native terminal support; found 'ConEmuHk64.dll'.
+4e34 reset_handle              145 resetting mismatched stdout handle
+4e34 reset_handle              145 resetting mismatched stderr handle
+4e34 history_db::initialise   1268 master bank ctag: |CTAG_1663167284_18455859_4204_0
+4e34 history_db::compact      1492 History:  0 active, 0 deleted
+4e34 reset_handle              145 resetting mismatched stdout handle
+4e34 reset_handle              145 resetting mismatched stderr handle
+4e34 history_db::compact      1492 History:  1 active, 0 deleted
